@@ -1,0 +1,25 @@
+.demoClub {min-height:100dvh;background:linear-gradient(160deg,#082e38df,#12382ce6),url(/hero-landscape.svg) center/cover fixed;color:#f7fff3;padding:24px 5vw 42px}
+.demoInner {max-width:1050px;margin:auto}
+.demoClub header,.demoClub article>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.demoClub header{border-bottom:1px solid #ffffff45;padding-bottom:20px}
+.demoClub header strong{font-size:19px;color:#d9ff96}
+.demoClub header span,.demoClub header a{font-size:14px;color:#fff}
+.demoClub h1{font-size:clamp(30px,4vw,50px);line-height:1.2;margin:32px 0 10px;letter-spacing:-.03em}
+.demoInner>p {color:#e4eee6;line-height:1.65;margin:0 0 26px}
+.demoColumns {display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.demoPanel{background:#fcfff6;color:#193932;padding:24px;border:1px solid #b7d0bb;border-radius:16px;box-shadow:0 5px 0 #09281d48}
+.demoClub fieldset{padding:0;border:0;margin:0 0 25px;min-width:0;display:flex;gap:6px;flex-wrap:wrap}
+.demoClub legend{padding:0 0 12px;font-weight:750;font-size:16px}
+.demoClub button{font:inherit;font-size:14px;cursor:pointer;padding:11px;color:#164438;border:1px solid #ceddce;background:white;border-radius:9px;min-height:44px}
+.demoClub button[aria-pressed=true]{background:#175440;color:white;border-color:#175440}
+.demoClub button:focus-visible,.demoClub button:hover{outline:3px solid #8fc891;outline-offset:1px}
+.demoClub small{font-size:13px;line-height:1.65;color:#4b665d}
+.demoClub section{display:grid;gap:12px}
+.demoClub article{padding:16px 21px}
+.demoClub article:first-child{background:#e5ffbf}
+.demoClub article strong{font-size:18px}
+.demoClub article b{font-size:14px;color:#246334}
+.demoClub article p{margin:7px 0 4px;font-size:15px}
+.demoReasons{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.demoReasons span{font-size:12px;background:#174a3615;padding:3px 9px;border-radius:5px}
+@media(max-width:850px){.demoColumns{grid-template-columns:1fr}.demoClub{padding:18px 4vw 36px}.demoPanel,.demoClub article{padding:16px}.demoClub button{padding:8px;font-size:13px}.demoClub fieldset{margin-bottom:16px}.demoClub h1{margin-top:20px}.demoClub header span{font-size:12px}}
